@@ -12,27 +12,17 @@ export const evento = {
     juntos: 'Camila & Julian',
   },
 
-  // Fecha y hora REALES: la cuenta regresiva apunta a la iglesia (18:00).
+  // Fecha y hora REALES: la cuenta regresiva apunta al civil (19:45).
   // IMPORTANTE: dejar el offset (-03:00 = Argentina). Sin offset, la cuenta
   // regresiva se calcula en la zona horaria de cada invitado.
-  fechaISO: '2027-01-16T18:00:00-03:00',
+  fechaISO: '2027-01-16T19:45:00-03:00',
   fechaTexto: '16 de enero de 2027',
   diaSemana: 'Sábado',
-
-  // Iglesia a confirmar. Cuando la tengan: lugar, direccion y mapaQuery
-  // (dejar mapaQuery vacío oculta el mapa; con dirección aparece solo).
-  ceremonia: {
-    lugar: 'Iglesia a confirmar',
-    direccion: '',
-    hora: '18:00 hs (aprox.)',
-    // Dirección tal cual va a la URL del mapa (sin key de Google necesaria)
-    mapaQuery: '',
-  },
 
   fiesta: {
     lugar: 'Las Marias Casona de Campo',
     direccion: 'Del Riego 2668 · Córdoba Capital',
-    hora: 'Civil y fiesta · 20:00 hs',
+    hora: 'Civil y fiesta · 19:45 hs',
     mapaQuery: 'Las Marias Casona de Campo, Del Riego 2668, Córdoba',
   },
 
@@ -82,7 +72,7 @@ export const evento = {
     // Recortada del video; reemplazar por otra si preferís.
     ogImage: '/images/og.jpg',
     descripcion:
-      'Nos casamos el 16 de enero de 2027. Toda la info de la ceremonia y la fiesta, acá.',
+      'Nos casamos el 16 de enero de 2027. Toda la info del civil y la fiesta, acá.',
   },
 };
 

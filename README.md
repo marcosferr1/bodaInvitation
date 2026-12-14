@@ -183,7 +183,7 @@ subí el contenido de `dist/`.
 
 ```
 src/
-  components/   Hero, ScrollVideo, Countdown, Ceremonia, Fiesta,
+  components/   Hero, ScrollVideo, Countdown, Fiesta,
                 Vestimenta, Regalos, Footer
   data/
     evento.js   ← todos los datos del evento, editar acá
