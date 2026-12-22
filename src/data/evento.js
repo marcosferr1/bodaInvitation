@@ -12,17 +12,17 @@ export const evento = {
     juntos: 'Camila & Julian',
   },
 
-  // Fecha y hora REALES: la cuenta regresiva apunta al civil (19:45).
+  // Fecha y hora REALES: la cuenta regresiva apunta al civil (19:50).
   // IMPORTANTE: dejar el offset (-03:00 = Argentina). Sin offset, la cuenta
   // regresiva se calcula en la zona horaria de cada invitado.
-  fechaISO: '2027-01-16T19:45:00-03:00',
+  fechaISO: '2027-01-16T19:50:00-03:00',
   fechaTexto: '16 de enero de 2027',
   diaSemana: 'Sábado',
 
   fiesta: {
     lugar: 'Las Marias Casona de Campo',
     direccion: 'Del Riego 2668 · Córdoba Capital',
-    hora: 'Civil y fiesta · 19:45 hs',
+    hora: 'Civil y fiesta · 19:50 hs',
     mapaQuery: 'Las Marias Casona de Campo, Del Riego 2668, Córdoba',
   },
 
@@ -35,7 +35,7 @@ export const evento = {
     precios: [
       ['Pagando antes del 16 de noviembre', '$120.000'],
       ['Pagando antes del 22 de diciembre', '$130.000'],
-      ['Pagando antes del 2 de enero', '$140.000'],
+      ['Pagando antes del 26 de diciembre', '$140.000'],
     ],
     alias: 'BODAJULIYCAMI',
     // Solo dígitos con código de país, sin + ni espacios.
