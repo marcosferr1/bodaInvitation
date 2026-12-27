@@ -32,6 +32,11 @@ export const evento = {
   },
 
   tarjeta: {
+    precios: [
+      ['Pagando antes del 16 de noviembre', '$120.000'],
+      ['Pagando antes del 22 de diciembre', '$130.000'],
+      ['Pagando antes del 26 de diciembre', '$140.000'],
+    ],
     // Reemplaza al alias: ya no se reciben confirmaciones.
     aviso: [
       '¡Gracias por acompañarnos! ❤️',
