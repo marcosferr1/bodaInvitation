@@ -1,35 +1,19 @@
 ---
 import { evento } from '../data/evento.js';
 
-const { precios, aviso, restricciones } = evento.tarjeta;
+const { aviso } = evento.tarjeta;
 ---
 
 <section class="bg-arena px-6 py-20 text-center sm:py-24" data-reveal>
-  <div class="mx-auto max-w-md">
-    <p class="text-xs tracking-[0.3em] uppercase text-bronce">Tarjeta</p>
-    <h2 class="mt-3 font-serif text-4xl text-tinta sm:text-5xl">Valor de la tarjeta</h2>
-
-    <dl class="mt-8 divide-y divide-arena rounded-lg bg-crema/70 px-5 py-2 text-left">
-      {
-        precios.map(([condicion, precio]) => (
-          <div class="flex flex-col gap-1 py-3">
-            <dt class="text-[0.65rem] tracking-[0.2em] uppercase text-tierra">{condicion}</dt>
-            <dd class="font-serif text-xl text-tinta">{precio}</dd>
-          </div>
-        ))
-      }
-    </dl>
-
-    <div class="mt-8 space-y-3">
-      {
-        aviso.map((linea, i) => (
-          <p class={i === 0 ? 'font-serif text-2xl text-tinta' : 'text-base leading-relaxed text-tierra'}>{linea}</p>
-        ))
-      }
-    </div>
-
-    <p class="mx-auto mt-10 max-w-xs border-t border-tierra/20 pt-6 font-serif text-lg italic leading-snug text-tierra">
-      {restricciones}
-    </p>
+  <div class="mx-auto max-w-md space-y-4">
+    {
+      aviso.map((linea, i) =>
+        i === 0 ? (
+          <h2 class="font-serif text-4xl text-tinta sm:text-5xl">{linea}</h2>
+        ) : (
+          <p class="text-base leading-relaxed text-tierra">{linea}</p>
+        ),
+      )
+    }
   </div>
 </section>

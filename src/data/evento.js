@@ -32,19 +32,12 @@ export const evento = {
   },
 
   tarjeta: {
-    precios: [
-      ['Pagando antes del 16 de noviembre', '$120.000'],
-      ['Pagando antes del 22 de diciembre', '$130.000'],
-      ['Pagando antes del 26 de diciembre', '$140.000'],
-    ],
     // Reemplaza al alias: ya no se reciben confirmaciones.
     aviso: [
       '¡Gracias por acompañarnos! ❤️',
       'Damos por finalizada la recepción de confirmaciones. Estamos cerrando la organización de nuestro casamiento!',
       '¡Gracias a todos los que van a compartir este día tan especial con nosotros!',
     ],
-    restricciones:
-      'Si tenés alguna restricción alimentaria, avisanos.',
   },
 
   // FALTA COMPLETAR — datos bancarios reales.
