@@ -37,13 +37,12 @@ export const evento = {
       ['Pagando antes del 22 de diciembre', '$130.000'],
       ['Pagando antes del 26 de diciembre', '$140.000'],
     ],
-    alias: 'BODAJULIYCAMI',
-    // Solo dígitos con código de país, sin + ni espacios.
-    // (ej: 5493511234567). Vacío oculta el botón.
-    whatsapp: '5493576468163',
-    whatsappTexto: '+54 9 3576 46-8163',
-    confirmacion:
-      'Lamentablemente son cupos limitados, mandanos tu confirmación lo antes posible para guardar tu lugar!',
+    // Reemplaza al alias: ya no se reciben confirmaciones.
+    aviso: [
+      '¡Gracias por acompañarnos! ❤️',
+      'Damos por finalizada la recepción de confirmaciones. Estamos cerrando la organización de nuestro casamiento!',
+      '¡Gracias a todos los que van a compartir este día tan especial con nosotros!',
+    ],
     restricciones:
       'Si tenés alguna restricción alimentaria, avisanos.',
   },
